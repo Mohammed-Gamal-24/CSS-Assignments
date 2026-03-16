@@ -1,0 +1,36 @@
+.my-p { /* (=> class) */
+  color: red;
+  font-size: 40px;
+}
+
+#my-p { /* (=> id) */
+  color: blue;
+  font-size: 40px;
+}
+
+/*
+  Target All Paragraphs
+*/
+
+p {
+  color: green;
+}
+
+p {
+  color: red; /* the latest line will display = red */
+}
+/*
+- kebab-case: main-header (most common in CSS)
+- camelCase: mainHeader (rare, often in JS-in-CSS) 
+- snake_case: main_header (not recommended in CSS)
+- PascalCase: MainHeader (Rarely used in plain CSS)
+- UPPER_CASE: MAIN_HEADER (not recommended in CSS)
+    Sometimes used in CSS variables or constants (in pre-processors like Sass)
+*/
+._test {
+  color: yellow;
+}
+
+.user-test {
+  color: brown;
+}

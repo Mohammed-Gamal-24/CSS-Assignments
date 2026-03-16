@@ -1,0 +1,18 @@
+div {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px auto;
+  width: 300px;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 20px;
+  background-color: #acacac;
+  color: black;
+}
+
+.one {
+  background-color: rgba(171 171 171 / 0.1);
+}
+
+.two {
+  opacity: 0.1;
+}

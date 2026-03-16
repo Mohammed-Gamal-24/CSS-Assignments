@@ -1,0 +1,9 @@
+*:not(body) {
+  margin: 0;
+  font-weight: normal;
+}
+
+div:nth-child(1) div:nth-last-child(2) {
+  color: red;
+  font-weight: bold;
+}

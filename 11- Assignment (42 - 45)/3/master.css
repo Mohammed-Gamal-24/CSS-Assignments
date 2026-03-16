@@ -1,0 +1,13 @@
+:root {
+  --mainColor: #009688;
+  --mainPadding: 10px;
+}
+
+div {
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 10px;
+  width: 70%;
+  color: var(--mainColor, red);
+  padding: var(--mainPadding, 10px);
+  border: 2px solid var(--mainColor, black);
+}

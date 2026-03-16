@@ -1,0 +1,12 @@
+div {
+  width: 400px;
+  margin: 0 auto;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  font-size: 20px !important;
+  background-color: #ddd !important;
+  color: black !important;
+  border: none !important;
+  font-weight: bold;
+  /* How can I hide text inside an element */
+}

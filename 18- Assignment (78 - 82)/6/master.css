@@ -1,0 +1,8 @@
+*:not(body) {
+  margin: 0;
+}
+
+div:not(:last-child) div:nth-last-of-type(2) {
+  color: red;
+  font-weight: bold;
+}

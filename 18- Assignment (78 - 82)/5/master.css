@@ -1,0 +1,8 @@
+div:nth-child(2) > p + div {
+  color: red;
+  font-weight: bold;
+}
+
+p {
+  margin: 0;
+}

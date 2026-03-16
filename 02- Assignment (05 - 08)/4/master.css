@@ -1,0 +1,27 @@
+div {
+  width: 370px;
+  height: 370px;
+  padding: 15px;
+  margin: 20px 15px;
+  background-color: #ddd;
+  background-image: url("../css-assignment-5-8.png");
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  background-repeat: no-repeat;
+  background-size: 80%;
+}
+
+.assign-4-shape-2 {
+  background-repeat: repeat-y;
+  background-position: right top;
+}
+
+.assign-4-shape-3 {
+  background-repeat: repeat-x;
+  background-position: left bottom;
+}
+
+.assign-4-shape-4 {
+  background-size: auto;
+  background-position: right bottom;
+}

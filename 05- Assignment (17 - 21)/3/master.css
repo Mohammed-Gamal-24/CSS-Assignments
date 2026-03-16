@@ -1,0 +1,17 @@
+div {
+  background-color: #eee;
+  width: 400px;
+  padding: 15px;
+  margin: 10px auto;
+}
+
+.d-2 {
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.d-3 {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

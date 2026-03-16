@@ -1,0 +1,9 @@
+/* div:nth-last-of-type(4):nth-last-of-type(6) */
+body > div:nth-child(n+4):nth-child(-n+6) {
+  color: red;
+  font-weight: bold;
+}
+
+p {
+  margin: 0;
+}

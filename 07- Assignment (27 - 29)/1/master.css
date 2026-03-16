@@ -1,0 +1,49 @@
+.parent {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  width: 800px;
+  margin: 20px auto;
+  background-color: #eee;
+  text-align: center;
+  overflow: hidden;
+}
+
+.l-1 {
+  background-color: #ddd;
+  padding: 15px 0;
+  margin-left: 15px;
+  margin-bottom: 15px;
+  margin-top: 15px;
+  width: calc(100% - 30px);
+}
+
+.l-3 div {
+  padding: 15px 0;
+  margin-left: 15px;
+  margin-bottom: 15px;
+  background-color: #ddd;
+  float: left;
+  width: calc((100% - 60px) / 3);
+}
+
+.l-2 div {
+  padding: 15px 0;
+  margin-left: 15px;
+  margin-bottom: 15px;
+  background-color: #ddd;
+  float: left;
+  width: calc((100% - 45px) / 2);
+}
+
+.l-4 div {
+  padding: 15px 0;
+  margin-left: 15px;
+  margin-bottom: 15px;
+  background-color: #ddd;
+  float: left;
+  width: calc((100% - 75px) / 4);
+}
+
+p {
+  clear: both;
+}

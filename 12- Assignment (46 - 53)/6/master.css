@@ -1,0 +1,84 @@
+* {
+  --backgcolor-1: #eee;
+  --backgcolor-2: #ddd;
+  --padding: 10px;
+  --display: flex;
+  --height: calc((25% - 20px) / 2);
+  --align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+  justify-content: space-between;
+}
+
+.page {
+  background-color: var(--backgcolor-1);
+  padding: var(--padding);
+  display: var(--display);
+  justify-content: space-between;
+  flex-flow: column wrap;
+  width: 1000px;
+  height: 500px;
+  margin: 50px auto;
+}
+
+
+.header {
+  display: var(--display);
+  height: var(--height);
+
+}
+
+.header div, ul {
+  background-color: var(--backgcolor-2);
+}
+
+.logo {
+  justify-content: center;
+  align-items: var(--align-items);
+  display: var(--display);
+  flex-basis: calc(10% - 5px);
+}
+
+ul {
+  list-style: none;
+  display: var(--display);
+  justify-content: flex-end;
+  align-items: var(--align-items);
+  flex-basis: calc(90% - 5px);
+  margin: 0;
+  padding-left: 0;
+}
+
+ul li {
+  margin-right: 10px;
+}
+
+/* _________separator_________ */
+
+.main-area {
+  display: var(--display);
+  height: 75%;
+}
+
+.content {
+  width: calc(70% - 5px);
+  background: var(--backgcolor-2);
+  padding: var(--padding);
+}
+
+.sidebar {
+  width: calc(30% - 5px);
+  background-color: var(--backgcolor-2); 
+  padding: var(--padding);
+}
+
+/* _________separator_________ */
+
+.footer {
+  display: var(--display);
+  height: var(--height);
+  background-color: var(--backgcolor-2);
+  align-items: var(--align-items);
+  padding: var(--padding);
+  height: var(--height);
+}

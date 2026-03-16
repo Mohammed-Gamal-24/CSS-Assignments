@@ -1,0 +1,14 @@
+div {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding: 15px;
+  border: 2px solid red;
+  width: 400px;
+  margin: 20px auto;
+}
+
+p {
+  background-color: #ddd;
+  padding: inherit;
+  border: inherit;
+}

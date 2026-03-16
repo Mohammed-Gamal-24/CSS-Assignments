@@ -1,0 +1,35 @@
+div {
+  width: 200px;
+  height: 200px;
+  position: relative;
+  top: 50vh;
+  left: 50vw;
+  transform: translate(-50%, -50%);
+  background-color: #607d8b;
+  border-bottom: 3px solid black;
+}
+
+div::before {
+  content: "";
+  width: 140px; 
+  height: 140px;
+  box-sizing: border-box;
+  background-color: black;
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  border-right: 3px solid white;
+  border-bottom: 3px solid white;
+  /* transform-origin: left bottom; */
+  /* transform: rotate(10deg); */
+  transform: translate(0, -90px) rotate(45deg);
+}
+
+div::after {
+  content: "Elzero";
+  position: absolute;
+  bottom: 5px;
+  left: 10px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}

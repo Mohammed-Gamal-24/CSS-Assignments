@@ -1,0 +1,26 @@
+/*
+  background-color: blueviolet; /*color name
+  background-color: rgb(138, 43, 226); /*RGB
+  background-color: #8a2be2; /*Hex Color Code
+  background-color: hsl(271, 76%, 53%); /*HSL Color Code
+  background-color: hwb(271 17% 11%); /*HWB Color Code
+  */
+
+  div {
+  font-family: Arial, Helvetica, sans-serif;
+  width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+  margin: 10px auto;
+  color: white;
+  background-color: blueviolet; /*RGB*/
+}
+
+.assign-1-shape-2 {
+  background-color: rgb(138 43 226 / 0.5); /*RGB*/
+}
+
+.assign-1-shape-3 {
+  background-color: rgb(138 43 226 / 0.1); /*RGB*/
+}

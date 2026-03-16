@@ -1,0 +1,43 @@
+table {
+  width: 700px;
+  margin: 20px auto;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  border-spacing: 1px;
+  border-bottom: 2px solid #2aa79c;
+}
+
+caption {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+td {
+  padding: 25px;
+  text-transform: capitalize;
+  background-color: #eee;
+}
+
+thead td {
+  font-weight: bold;
+  background-color: #404040;
+  color: white;
+  padding: 10px 20px;
+}
+
+a {
+  color: white;
+  padding: 2px 5px;
+}
+
+.view {
+  background-color: #03a9f4;
+}
+
+.delete {
+  background-color: #e91e63;
+}
+
+/* .last-row td {
+  border-bottom: 2px solid green;
+} */
